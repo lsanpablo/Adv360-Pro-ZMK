@@ -1,0 +1,6 @@
+#define VERSION_MACRO
+macro_ver: macro_ver {
+compatible = "zmk,behavior-macro";
+#binding-cells = <0>;
+bindings = <&kp N2>, <&kp N0>, <&kp N2>, <&kp N6>, <&kp N1>, <&kp N2>, <&kp N1>, <&kp N4>, <&kp MINUS>, <&kp K>, <&kp E>, <&kp Y>, <&kp M>, <&kp MINUS>, <&kp F>, <&kp N7>, <&kp N3>, <&kp N6>, <&kp F>, <&kp N7>, <&kp N3>, <&kp MINUS>, <&kp C>, <&kp L>, <&kp I>, <&kp Q>, <&kp U>, <&kp E>, <&kp RET>;
+};
